@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mein Android Projekt</string>
+    <string name="welcome_message">Willkommen.</string>
+</resources>
